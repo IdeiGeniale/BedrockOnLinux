@@ -26,7 +26,7 @@ Download and open the AppImage, and select the APK you want to install. After th
 ---
 
 ## Disclaimer
-This program requires you have your own APK and that it was obtained legally. I am not responsible for any lawsuits about getting the game in an illegal way, as this program does NOT redistribute Minecraft in any way, shape or form. This program just installs and runs the app for you.
+This program requires you have your own APK and that it was obtained legally. I am not responsible for any legal consequences arising from the unlawful acquisition of Minecraft, as this program does NOT redistribute Minecraft in any way, shape or form. This program just installs and runs the app for you.
 
 ---
 
