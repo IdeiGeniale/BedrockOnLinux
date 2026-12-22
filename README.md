@@ -33,4 +33,5 @@ This program requires you have your own APK and that it was obtained legally. I 
 ## License
 This program is licensed under the GNU General Public License, which allows you to to copy, inspect, change and redistribute my code, but you will need to credit me, but you will need to redistribute it with the same license, and you aren't allowed to add extra restrictions (like NDAs). I am also not legally responsible for anyone that gets infected by a third-party's modified version of my code. You also need to keep the license text and copyright notices present.
 
+Not affiliated with Mojang or Microsoft.
 ---
