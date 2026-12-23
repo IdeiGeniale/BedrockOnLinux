@@ -1,4 +1,4 @@
-# BedrockOnLinux
+# MCPEOnLinux
 Play Minecraft: Bedrock Edition on Linux!
 
 ---
