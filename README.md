@@ -4,7 +4,7 @@ Play Minecraft: Bedrock Edition on Linux!
 ---
 
 ## Requirements
-You need to install Waydroid and Weston yourself for the BedrockOnLinux app to actually launch Minecraft Bedrock (and play).
+You need to install Waydroid and Weston yourself for the MCPEOnLinux app to actually launch Minecraft Bedrock (and play).
 
 How to install Waydroid and Weston:
 
